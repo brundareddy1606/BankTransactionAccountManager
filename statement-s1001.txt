@@ -1,0 +1,12 @@
+BANK ACCOUNT STATEMENT
+======================
+Account holder: bhanu
+Account number: s1001
+Account type: Savings
+Current balance: INR 2185.00
+
+TRANSACTION HISTORY
+-------------------
+2026-11-26 12:09:42 - Account opened. Balance: INR 2000.00
+2026-11-26 12:10:10 - Deposit: +INR 200.00 | Balance: INR 2200.00
+2026-11-26 12:10:28 - Withdrawal: -INR 15.00 | Balance: INR 2185.00
